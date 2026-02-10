@@ -1,0 +1,49 @@
+# Секреты и конфигурация с токенами/ключами
+.env
+.env.*
+!.env.example
+
+# Виртуальное окружение Python
+venv/
+.venv/
+env/
+.env/
+
+# Кэш и артефакты Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Логи и временные файлы
+*.log
+*.tmp
+*.temp
+.cache/
+
+# IDE / редакторы
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
